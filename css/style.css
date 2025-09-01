@@ -39,6 +39,20 @@ nav{
   display: flex;
   min-width: 500px;
   justify-content: space-between;
+  margin: 0 auto;
+}
+
+.menu {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;;
+}
+
+.menu-hamburguer {
+  display: none;
+  color: white;
+  cursor: pointer;
 }
 
 /*Botões*/
@@ -130,7 +144,6 @@ p{
 .baixo{
   display: flex;
   height: 120px;
-  width: 2000px;
   top: 10px;
   left: 10px;
   align-items: center;
@@ -178,4 +191,23 @@ p{
 @media (max-width: 768px){
   .topo nav{ gap: 16px; }
   .container-botoes{ gap: 12px; }
+  .menu {
+    display: none;
+    position: fixed;
+    top: 120px;
+    bottom: 0;
+    right: 0;
+    width: 400px;
+    background: white;
+  }
+  .menu.active {
+    display: block;
+  }
+  .menu nav {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .menu-hamburguer {
+    display: block;
+  }
 }
